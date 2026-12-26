@@ -1,5 +1,5 @@
 /* app instalável — guarda TODOS os arquivos do app para abrir sem internet */
-const CACHE='app-my4iiezp';
+const CACHE='app-my4ijfto';
 const TUDO=["./","./raio-x-zip.html","./sk-app.webmanifest","./sk-icone-192.png","./sk-icone-512.png"];
 const INICIO='./raio-x-zip.html';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>Promise.all(TUDO.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting()))});
